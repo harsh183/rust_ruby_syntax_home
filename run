@@ -1,0 +1,7 @@
+#!/bin/zsh
+set -ex
+
+set -ex
+
+rustc $1.rs 
+./$1
